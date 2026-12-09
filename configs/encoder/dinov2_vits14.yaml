@@ -1,0 +1,11 @@
+name: dinov2_vits14
+type: dinov2
+model_name: dinov2_vits14
+repo: facebookresearch/dinov2
+embed_dim: 384
+num_patches: 256
+grid_size: 16
+patch_size: 14
+image_size: 224
+freeze: true
+pretrained: true

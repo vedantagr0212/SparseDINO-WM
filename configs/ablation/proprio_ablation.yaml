@@ -1,0 +1,6 @@
+# @package _global_
+dynamics:
+  use_proprio: false
+  predict_proprio: false
+planner:
+  proprio_weight: 0.0

@@ -1,0 +1,12 @@
+name: default
+env_name: mock_2d
+num_episodes: 5
+max_steps: 20
+success_threshold: 0.15
+drift_max_horizon: 24
+drift_alert_horizon: 12
+cosine_decay_threshold: 0.75
+record_video: false
+video_dir: runs/videos
+warmup_runs: 2
+profile_runs: 5

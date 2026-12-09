@@ -1,0 +1,43 @@
+defaults:
+  - encoder: mock_dino
+  - dynamics: causal_vit
+  - data: synthetic
+  - planner: cem
+  - eval: default
+  - _self_
+
+seed: 42
+deterministic: true
+device: auto
+run_id: null
+output_dir: runs
+
+tracking:
+  use_wandb: false
+  wandb_project: sparsedino-wm
+  wandb_entity: null
+  log_interval: 10
+
+training:
+  epochs: 2
+  batch_size: 8
+  num_workers: 0
+  lr: 3.0e-4
+  min_lr: 1.0e-5
+  weight_decay: 1.0e-4
+  warmup_steps: 20
+  grad_clip: 1.0
+  amp: false
+  amp_dtype: bf16
+  ema_decay: 0.995
+  rollout_horizon: 3
+  rollout_loss_weight: 0.5
+  save_every: 1
+  checkpoint_dir: checkpoints
+  resume_from: null
+
+hydra:
+  run:
+    dir: ${output_dir}/${now:%Y%m%d_%H%M%S}_hydra
+  job:
+    chdir: false

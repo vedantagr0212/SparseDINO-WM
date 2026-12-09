@@ -1,0 +1,15 @@
+# @package _global_
+defaults:
+  - override /encoder: dinov2_vits14
+  - override /data: pusht_pointmaze
+  - override /planner: cem
+
+data:
+  env_name: pusht
+eval:
+  env_name: pusht
+  num_episodes: 30
+planner:
+  pruning_mode: spatial_prune
+  pruning_ratio: 0.40
+  horizon: 8

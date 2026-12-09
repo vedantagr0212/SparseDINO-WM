@@ -1,0 +1,35 @@
+name: ablation_matrix
+benchmarks:
+  - env: pusht
+    data_override: data=pusht_pointmaze
+    eval_override: eval.env_name=pusht
+  - env: pointmaze
+    data_override: data=pusht_pointmaze
+    eval_override: eval.env_name=pointmaze
+
+pruning_regimes:
+  - tag: dense
+    overrides:
+      - planner.pruning_mode=dense
+      - planner.pruning_ratio=0.0
+  - tag: prune_20
+    overrides:
+      - planner.pruning_mode=spatial_prune
+      - planner.pruning_ratio=0.20
+  - tag: prune_40
+    overrides:
+      - planner.pruning_mode=spatial_prune
+      - planner.pruning_ratio=0.40
+  - tag: prune_60
+    overrides:
+      - planner.pruning_mode=spatial_prune
+      - planner.pruning_ratio=0.60
+  - tag: cls_only
+    overrides:
+      - planner.pruning_mode=cls_only
+      - planner.pruning_ratio=0.0
+
+horizons: [4, 8, 12, 16]
+use_proprio_flags: [true, false]
+planners: [cem, mppi]
+seeds: [42, 43, 44]

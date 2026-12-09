@@ -1,0 +1,13 @@
+name: synthetic
+env_name: mock_2d
+num_episodes: 20
+episode_length: 16
+seq_len: 6
+image_size: 224
+action_dim: 2
+proprio_dim: 4
+train_ratio: 0.8
+val_ratio: 0.1
+test_ratio: 0.1
+cache_path: null
+cache_format: npz

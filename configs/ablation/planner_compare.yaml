@@ -1,0 +1,8 @@
+# @package _global_
+defaults:
+  - override /planner: mppi
+
+planner:
+  horizon: 8
+  pruning_mode: spatial_prune
+  pruning_ratio: 0.40

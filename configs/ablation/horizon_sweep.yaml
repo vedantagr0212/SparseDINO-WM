@@ -1,0 +1,11 @@
+# @package _global_
+defaults:
+  - override /planner: cem
+
+planner:
+  horizon: 12
+  pruning_mode: spatial_prune
+  pruning_ratio: 0.40
+eval:
+  drift_max_horizon: 24
+  drift_alert_horizon: 12

@@ -1,0 +1,15 @@
+name: pusht_pointmaze
+env_name: pusht
+dataset_root: data/raw
+cache_dir: data/cache
+num_episodes: 200
+episode_length: 64
+seq_len: 12
+image_size: 224
+action_dim: 2
+proprio_dim: 4
+train_ratio: 0.8
+val_ratio: 0.1
+test_ratio: 0.1
+cache_path: data/cache/pusht_vits14.h5
+cache_format: hdf5
